@@ -69,7 +69,8 @@ Jaeik Kim, Yoonjae Baek, Aecheon Jung, Hongyeob Kim, <strong><span style="color:
 - *2022.02*: <strong>Excellence Award</strong>, Inha Artificial Intelligence Challenge.
 
 # 🔍 Academic Activities
-- Pattern Recognition 2026 Reviewer
+- **Journal Reviewer**: Pattern Recognition, Neurocomputing
+- **Conference Reviewer**: ICRA, AAAI, ACM MM
 
 # 📖 Educations
 - *<strong>2024.03 - Present</strong>*: Sungkyunkwan University, Ph.D. Student, Department of Immersive Media Engineering.
